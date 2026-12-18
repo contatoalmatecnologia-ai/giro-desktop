@@ -1,0 +1,68 @@
+{
+  "name": "giro-desktop",
+  "productName": "Giro",
+  "version": "1.0.0",
+  "description": "Giro, gestão de locação da F&L, no computador",
+  "main": "main.js",
+  "author": "Alma Tecnologia <contatoalmatecnologia@gmail.com>",
+  "homepage": "https://giro.almabrandingoficial.com.br",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "build": {
+    "appId": "br.com.fellocacoes.giro",
+    "productName": "Giro",
+    "files": [
+      "main.js",
+      "offline.html",
+      "assets/**"
+    ],
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "Giro-Instalador-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Giro",
+      "runAfterFinish": true
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Office",
+      "icon": "build/icon.png",
+      "artifactName": "Giro-${version}.${ext}",
+      "syncDesktopName": true
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "contatoalmatecnologia-ai",
+        "repo": "giro-desktop",
+        "releaseType": "release"
+      }
+    ]
+  },
+  "dependencies": {
+    "electron-updater": "6.8.11"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "desktopName": "giro.desktop"
+}
