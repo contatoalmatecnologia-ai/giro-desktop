@@ -1,7 +1,7 @@
 {
   "name": "giro-desktop",
   "productName": "Giro",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Giro, gestão de locação da F&L, no computador",
   "main": "main.js",
   "author": "Alma Tecnologia <contatoalmatecnologia@gmail.com>",
@@ -29,7 +29,7 @@
         "nsis"
       ],
       "icon": "build/icon.ico",
-      "artifactName": "Giro-Instalador-${version}.${ext}"
+      "artifactName": "Giro-Instalador.${ext}"
     },
     "nsis": {
       "oneClick": true,
@@ -45,7 +45,7 @@
       ],
       "category": "Office",
       "icon": "build/icon.png",
-      "artifactName": "Giro-${version}.${ext}",
+      "artifactName": "Giro.${ext}",
       "syncDesktopName": true
     },
     "publish": [
